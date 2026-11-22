@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="JasmineCo Inc provides bookkeeping, notary, document preparation, printing, and administrative support services in Flowood, Mississippi.">
+  <title>JasmineCo Inc | Professional Business Services</title>
+  <style>
+    :root {
+      --navy: #173c62;
+      --dark: #102b48;
+      --gold: #d7ad63;
+      --light: #f3f6fa;
+      --text: #34465a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, sans-serif; color: var(--text); line-height: 1.65; }
+    a { color: var(--navy); }
+    .container { max-width: 1100px; margin: auto; padding: 0 22px; }
+    header { background: white; border-bottom: 1px solid #e2e8f0; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; flex-wrap: wrap; }
+    .brand { font-size: 24px; font-weight: bold; color: var(--navy); text-decoration: none; }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a { text-decoration: none; font-size: 14px; font-weight: bold; }
+    .hero { background: linear-gradient(135deg, var(--navy), var(--dark)); color: white; padding: 85px 0; }
+    .eyebrow { color: var(--gold); font-size: 13px; font-weight: bold; letter-spacing: 2px; }
+    h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.15; max-width: 750px; margin: 16px 0; }
+    h2 { color: var(--navy); font-size: 30px; line-height: 1.25; }
+    h3 { color: var(--navy); margin-bottom: 8px; }
+    .hero p { max-width: 650px; color: #e0e9f3; font-size: 18px; }
+    .btn { display: inline-block; background: var(--gold); color: #142b43; padding: 13px 24px; border-radius: 6px; text-decoration: none; font-weight: bold; margin: 10px 10px 0 0; }
+    .btn-outline { border: 1px solid white; background: transparent; color: white; }
+    section { padding: 65px 0; }
+    .light { background: var(--light); }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 30px; }
+    .card { background: white; border: 1px solid #e0e6ef; border-radius: 10px; padding: 25px; }
+    .symbol { color: #b58a44; font-size: 27px; }
+    .payment { background: var(--navy); border-radius: 12px; color: white; padding: 40px; text-align: center; }
+    .payment h2 { color: white; }
+    .payment p { max-width: 650px; margin: 12px auto; }
+    .policies details { background: white; border: 1px solid #dce3eb; border-radius: 8px; padding: 17px 20px; margin: 12px 0; }
+    .policies summary { cursor: pointer; font-weight: bold; color: var(--navy); }
+    .policies details p, .policies details ul { margin-bottom: 12px; }
+    .contact { background: var(--light); }
+    footer { background: var(--dark); color: #dbe5ef; padding: 35px 0; text-align: center; font-size: 14px; }
+    footer a { color: #f1d49c; }
+    @media(max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding: 60px 0; }
+      section { padding: 45px 0; }
+      .payment { padding: 25px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home">JasmineCo Inc</a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#payment">Payments</a>
+      <a href="#policies">Policies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div class="container">
+      <div class="eyebrow">BUSINESS SUPPORT MADE SIMPLE</div>
+      <h1>Professional Services. Personal Attention.</h1>
+      <p>Reliable bookkeeping, document preparation, printing, notary, and administrative support services for individuals and businesses.</p>
+      <a class="btn" href="#services">Explore Our Services</a>
+      <a class="btn btn-outline" href="#contact">Contact Us</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="container">
+      <h2>How We Can Help</h2>
+      <p>Practical services designed to make everyday business and administrative tasks easier.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="symbol">▦</div>
+          <h3>Bookkeeping</h3>
+          <p>Organizing financial records, tracking transactions, and general bookkeeping assistance.</p>
+        </div>
+        <div class="card">
+          <div class="symbol">✦</div>
+          <h3>Notary Services</h3>
+          <p>Notarial services for eligible documents, subject to notary availability and applicable state requirements.</p>
+        </div>
+        <div class="card">
+          <div class="symbol">▤</div>
+          <h3>Document Preparation</h3>
+          <p>Formatting, typing, organizing, and preparing general business and administrative documents.</p>
+        </div>
+        <div class="card">
+          <div class="symbol">▣</div>
+          <h3>Printing Services</h3>
+          <p>Printing and document support for personal and business needs.</p>
+        </div>
+        <div class="card">
+          <div class="symbol">☷</div>
+          <h3>Administrative Support</h3>
+          <p>General office assistance, record organization, and administrative coordination.</p>
+        </div>
+        <div class="card">
+          <div class="symbol">◇</div>
+          <h3>Business Assistance</h3>
+          <p>Project-based administrative and operational support tailored to agreed customer needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" id="about">
+    <div class="container">
+      <h2>About JasmineCo Inc</h2>
+      <p>JasmineCo Inc is a Mississippi business services company serving individuals and organizations with everyday administrative and business support needs.</p>
+      <p>We focus on clear communication, dependable service, and straightforward payment arrangements.</p>
+      <p>Services are subject to availability and applicable professional or licensing requirements. We do not provide legal advice or regulated accounting services unless appropriately authorized.</p>
+    </div>
+  </section>
+
+  <section id="payment">
+    <div class="container">
+      <div class="payment">
+        <h2>Make a Secure Payment</h2>
+        <p>Pay a service fee, agreed deposit, or outstanding balance using our secure Stripe checkout.</p>
+        <p>Enter the payment amount agreed upon with JasmineCo Inc. Please confirm your service and amount before submitting payment.</p>
+        <a class="btn" href="https://buy.stripe.com/bJe00ja0l4LQ0zk7Ysc7u02" target="_blank" rel="noopener noreferrer">Pay Securely with Stripe</a>
+        <p><small>Payments are processed by Stripe. Payment does not automatically schedule or confirm a service. For questions, contact info@jasminecoinc.com.</small></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="light policies" id="policies">
+    <div class="container">
+      <h2>Customer Policies</h2>
+      <p>Please review the following information before requesting services or making a payment.</p>
+
+      <details id="billing">
+        <summary>Payment & Billing Policy</summary>
+        <p>JasmineCo Inc accepts payments before services begin, at the time of service, or after completion, depending on the agreed arrangement.</p>
+        <p>Customers are informed of applicable fees, deposits, and payment schedules before work begins. Recurring services, if offered, are billed according to a separate agreement.</p>
+        <p>Customers using our Stripe payment link must enter the amount agreed upon with JasmineCo Inc. The link is intended for payment of legitimate service charges, deposits, and outstanding balances, not donations.</p>
+      </details>
+
+      <details id="refunds">
+        <summary>Refund & Cancellation Policy</summary>
+        <p>Customers may request a cancellation or refund by emailing info@jasminecoinc.com or calling (662) 288-7515.</p>
+        <p>Payments for services that have not started are generally eligible for a full refund. For partially completed services, any refund is assessed based on the work performed, nonrecoverable costs disclosed in advance, and the applicable service agreement.</p>
+        <p>Completed services are reviewed individually when a customer reports a delivery or quality concern. If services are not delivered as agreed, we will review the circumstances and provide an appropriate resolution.</p>
+        <p>Refunds, when approved, are returned to the original payment method where possible. Processing times depend on the payment provider and financial institution.</p>
+        <p>Nothing in this policy limits rights provided by applicable law.</p>
+      </details>
+
+      <details id="disputes">
+        <summary>Billing Disputes & Customer Complaints</summary>
+        <p>If you believe a charge is incorrect, duplicated, or unauthorized, please contact info@jasminecoinc.com with the transaction date, amount, and a description of the issue.</p>
+        <p>We will review available transaction records and service documentation and communicate the outcome or next steps.</p>
+        <p>Customers retain the right to contact their bank or card issuer to dispute a transaction. This policy does not require customers to waive chargeback or other legal rights.</p>
+      </details>
+
+      <details id="delivery">
+        <summary>Service Delivery Policy</summary>
+        <p>Services may be delivered in person, electronically, or through another agreed method, depending on the type of service.</p>
+        <p>Pricing, scope, required documents, and estimated delivery dates are communicated before services begin.</p>
+        <p>Completion timelines may change if additional information, customer approvals, or third-party processing is required. Customers will be informed of material changes.</p>
+      </details>
+
+      <details id="privacy">
+        <summary>Privacy Policy</summary>
+        <p>JasmineCo Inc may collect customer names, contact details, service requests, communications, and documents necessary to provide requested services.</p>
+        <p>We use this information to communicate with customers, perform services, maintain business records, address billing concerns, and comply with applicable legal obligations.</p>
+        <p>Payments are handled through Stripe's hosted checkout. JasmineCo Inc does not collect payment-card numbers through this website.</p>
+        <p>We may share information with service providers when necessary to perform requested services, process payments, or comply with law. We do not sell customer personal information.</p>
+        <p>We take reasonable measures to protect information, but no internet transmission or storage system is completely secure. Do not email sensitive identity or financial documents unless we have arranged an appropriate secure submission method.</p>
+        <p>To request information about personal data or raise a privacy concern, contact info@jasminecoinc.com. Requests will be handled subject to applicable legal and recordkeeping obligations.</p>
+      </details>
+
+      <details id="terms">
+        <summary>Terms of Service</summary>
+        <p>By requesting or purchasing services from JasmineCo Inc, customers agree to the scope, pricing, and payment terms communicated for the applicable service.</p>
+        <p>Customers are responsible for providing accurate information and documents needed to complete their requests.</p>
+        <p>JasmineCo Inc may decline requests that are unlawful, outside its available services, or subject to professional licensing restrictions.</p>
+        <p>Document preparation and administrative support do not constitute legal advice. General bookkeeping assistance does not constitute an audit, attestation, or other regulated accounting engagement.</p>
+        <p>Service delivery, cancellations, refunds, and billing disputes are governed by the policies on this page and any applicable written service agreement, subject to applicable law.</p>
+        <p>For questions about these terms, contact info@jasminecoinc.com.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Contact JasmineCo Inc</h2>
+      <p>Questions about our services, pricing, payments, or an existing request? Contact us.</p>
+      <p><strong>Email:</strong> <a href="mailto:info@jasminecoinc.com">info@jasminecoinc.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+16622887515">(662) 288-7515</a></p>
+      <p><strong>Business Mailing Address:</strong><br>
+      3900 Lakeland Drive, Ste 200 #1191<br>
+      Flowood, Mississippi 39232<br>
+      United States</p>
+      <p><small>Please contact us before visiting. In-person service availability and appointment locations must be confirmed.</small></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <strong>JasmineCo Inc</strong>
+    <p>Professional Business & Administrative Services</p>
+    <p>
+      <a href="#refunds">Refunds</a> ·
+      <a href="#disputes">Disputes</a> ·
+      <a href="#privacy">Privacy</a> ·
+      <a href="#terms">Terms</a> ·
+      <a href="#contact">Contact</a>
+    </p>
+    <p>&copy; 2026 JasmineCo Inc. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
