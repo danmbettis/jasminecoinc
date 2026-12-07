@@ -28,19 +28,25 @@
     h3 { margin-bottom: .45rem; font-size: 1.12rem; line-height: 1.25; }
     p { margin-bottom: .8rem; }
     .wrap { width: min(69rem, calc(100% - 2.5rem)); margin-inline: auto; }
-    .site-header { border-bottom: 1px solid var(--line); }
+    .site-header { background: var(--white); border-bottom: 1px solid var(--line); }
     .header-row, .nav, .actions, .footer-links {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
       gap: .65rem 1.2rem;
     }
-    .header-row { justify-content: space-between; padding-block: 1.1rem; }
-    .brand { color: var(--plum); font-weight: 700; font-size: 1.15rem; text-decoration: none; }
-    .nav a { color: var(--ink); font-size: .94rem; text-decoration: none; }
+    .header-row { flex-direction: column; justify-content: center; padding-block: .85rem 1.05rem; }
+    .nav { justify-content: center; }
+    .brand { color: var(--plum); font: 700 1.35rem/1.15 Georgia, "Times New Roman", serif; text-decoration: none; }
+    .nav a { color: var(--ink); font-size: .9rem; text-decoration: none; }
     .nav a:hover { text-decoration: underline; }
-    .hero { padding-block: clamp(2.8rem, 8vw, 6.2rem); }
-    .hero-grid, .payment-grid, .contact-grid {
+    .hero {
+      padding-block: clamp(2.7rem, 7vw, 5rem) 1.7rem;
+      text-align: center;
+      background: radial-gradient(ellipse at 50% 15%, #f2dce4 0%, #f8ebe9 48%, var(--paper) 78%);
+    }
+    .hero-copy { margin-inline: auto; max-width: 47rem; }
+    .contact-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
       gap: clamp(1.5rem, 6vw, 5rem);
@@ -48,40 +54,38 @@
     }
     .hero h1 { color: var(--plum); margin-bottom: 1rem; font-size: clamp(3rem, 8.1vw, 6.1rem); }
     .hero-summary { font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.35rem, 2.6vw, 1.9rem); line-height: 1.28; }
-    .hero p { max-width: 41ch; }
+    .hero p { max-width: 50ch; margin-inline: auto; }
+    .hero .actions { justify-content: center; }
     .actions { margin-top: 1.25rem; }
     .button {
       display: inline-block;
       padding: .72rem 1rem;
       border: 1px solid transparent;
-      border-radius: .3rem;
+      border-radius: 999px;
       background: var(--plum);
       color: white;
       font-weight: 700;
       text-decoration: none;
     }
     .button:hover { background: #563a5e; }
-    .quick-links {
-      align-self: center;
-      padding: clamp(1.2rem, 3.5vw, 2.25rem);
-      border-top: 4px solid var(--accent);
-      background: var(--rose);
-    }
-    .quick-links h2 { font-size: clamp(1.35rem, 2.8vw, 1.9rem); margin-bottom: .8rem; }
-    .quick-links ul { list-style: none; margin: 0; padding: 0; }
-    .quick-links a { display: block; padding-block: .65rem; border-top: 1px solid #cdbac6; }
+    .quick-links { margin: clamp(2rem, 5vw, 3.6rem) auto 0; }
+    .quick-links h2 { font: 700 1rem/1.25 Arial, Helvetica, sans-serif; letter-spacing: 0; margin-bottom: .8rem; }
+    .quick-links ul { display: flex; justify-content: center; flex-wrap: wrap; gap: .6rem; list-style: none; margin: 0; padding: 0; }
+    .quick-links a { display: block; padding: .45rem .8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--white); font-size: .9rem; }
+    .quick-links a:hover { background: var(--rose); }
     .section { padding-block: clamp(2.5rem, 6vw, 4.75rem); }
     .intro { color: var(--muted); max-width: 58ch; }
     .services { border-top: 1px solid var(--line); }
     .service-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: .85rem;
       margin-top: 1.5rem;
-      border: 1px solid var(--line);
-      background: var(--line);
     }
-    .service-grid article { background: var(--white); padding: clamp(1.15rem, 3vw, 1.7rem); }
+    .service-grid article { background: var(--white); border: 1px solid var(--line); border-radius: 1rem; padding: clamp(1.15rem, 3vw, 1.7rem); }
+    .service-grid #bookkeeping, .service-grid #notary { grid-column: span 2; }
+    .service-grid #bookkeeping { background: #f3e4e9; }
+    .service-grid #notary { background: #f6ecdf; }
     .service-grid p { margin-bottom: 0; }
     .service-grid .service-price { margin-top: .9rem; color: var(--plum); font-weight: 700; }
     .service-grid .price-note { margin-top: .45rem; color: var(--muted); font-size: .9rem; }
@@ -90,14 +94,13 @@
     .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; padding-left: 1.5rem; margin-bottom: 0; }
     .steps li { padding: .25rem .25rem 0 .15rem; }
     .steps li::marker { color: var(--accent); font-weight: 700; }
-    .payment { background: var(--plum); color: white; }
-    .payment a:not(.button) { color: #fff0d3; }
-    .payment a:focus-visible, footer a:focus-visible { outline-color: #ffdc9d; }
-    .payment .button { background: #f4e7c9; color: var(--plum); }
-    .payment .button:hover { background: #fff1d1; }
-    .payment-grid { gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1.2rem; }
-    .payment-grid article { border: 1px solid #a58aab; padding: clamp(1.15rem, 3.5vw, 1.65rem); height: 100%; }
-    .payment-label { display: inline-block; color: #fff0d3; border: 1px solid #d8bf8f; padding: .15rem .5rem; font-size: .8rem; font-weight: 700; }
+    .payment { background: var(--rose); color: var(--plum); }
+    .payment .wrap { max-width: 49rem; }
+    footer a:focus-visible { outline-color: #ffdc9d; }
+    .payment-grid { margin-top: 1.2rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--white); }
+    .payment-grid article { padding: clamp(1.15rem, 3.5vw, 1.65rem); }
+    .payment-grid article + article { border-top: 1px solid var(--line); }
+    .payment-label { display: inline-block; color: var(--plum); background: var(--rose); border-radius: 999px; padding: .15rem .6rem; font-size: .8rem; font-weight: 700; }
     .policies details { border-bottom: 1px solid var(--line); padding: .8rem 0; }
     .policies details:first-of-type { border-top: 1px solid var(--line); }
     .policies summary { color: var(--plum); font-weight: 700; cursor: pointer; padding: .2rem 0; }
@@ -109,9 +112,12 @@
     footer { background: #302235; color: white; padding-block: 1.75rem; }
     footer a { color: #fff0d3; }
     footer p { margin: .7rem 0 0; }
-    @media (max-width: 52rem) { .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 56rem) {
+      .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .service-grid #bookkeeping, .service-grid #notary { grid-column: auto; }
+    }
     @media (max-width: 39rem) {
-      .hero-grid, .service-grid, .steps, .payment-grid, .contact-grid { grid-template-columns: 1fr; }
+      .service-grid, .steps, .contact-grid { grid-template-columns: 1fr; }
       .hero h1 { font-size: clamp(2.4rem, 11vw, 4.3rem); }
     }
   </style>
@@ -132,8 +138,8 @@
 
 <main id="home">
   <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
+    <div class="wrap hero-stage">
+      <div class="hero-copy">
         <h1>JasmineCo Inc</h1>
         <p class="hero-summary">Bookkeeping, notary, and document services in Flowood, Mississippi.</p>
         <p>Get help organizing records, preparing or printing documents, and keeping up with administrative work for your business or personal needs.</p>
@@ -143,7 +149,7 @@
         </div>
       </div>
       <nav class="quick-links" aria-label="Find a service">
-        <h2>What do you need help with?</h2>
+        <h2>Find a service</h2>
         <ul>
           <li><a href="#bookkeeping">Organize financial records</a></li>
           <li><a href="#notary">Ask about a notary appointment</a></li>
